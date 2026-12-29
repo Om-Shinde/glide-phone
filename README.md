@@ -20,6 +20,7 @@ If Play Protect blocks the install, don't turn it off. Install from a computer o
 - Pay, buy or order. It stops and leaves that button to you.
 - Type passwords, PINs, codes or card numbers, or send a screen that asks for them.
 - Read or open the banking, UPI, wallet, password and login-code apps it recognises.
+- Answer Android's own permission pop-ups. It waits for you to choose.
 - Send, delete, call, install or share without asking you first.
 
 These checks look at app names and the words on screen, so they can miss something. Keep an eye on it, and tap **Stop** at any time.
